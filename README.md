@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/step-5"><img src="assets/banner.png" width="100%" alt="Step 5 examples &amp; prompts on VibeBench"></a>
+
 # Awesome Step 5 cases: examples & prompts
 
 > “Our flagship for agentic work, built to deliver frontier intelligence for everyday productivity.” — [StepFun](https://x.com/StepFun_ai/status/2127593712020799889)
@@ -32,7 +34,7 @@ The best real-world Step 5 outputs people posted, picked by [VibeBench](https://
 </tr>
 </table>
 
-## Comparisons (3)
+## Comparisons (4)
 
 Step 5 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -40,6 +42,7 @@ Step 5 side by side with other models. Each comparison also appears in the other
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/combine-harvester-vs-deepseek"><img src="assets/thumbs/combine-harvester-vs-deepseek.jpg" width="200" alt="Combine Harvester: HungerG vs DeepSeek"></a><br><a href="comparisons/combine-harvester-vs-deepseek.md">Combine Harvester: HungerG vs DeepSeek</a> · 👍 240</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/crypto-trading-dashboard-comparison"><img src="assets/thumbs/crypto-trading-dashboard-comparison.jpg" width="200" alt="Crypto Trading Intelligence Dashboard"></a><br><a href="comparisons/crypto-trading-dashboard-comparison.md">Crypto Trading Intelligence Dashboard</a> · 👍 170</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/solenxp-gpt-6-2-astra-vs-step-5-gta-browser"><img src="assets/thumbs/solenxp-gpt-6-2-astra-vs-step-5-gta-browser.jpg" width="200" alt="GPT-6.2 Astra vs Step 5: GTA-Style Browser Games"></a><br><a href="comparisons/solenxp-gpt-6-2-astra-vs-step-5-gta-browser.md">GPT-6.2 Astra vs Step 5: GTA-Style Browser Games</a> · 👍 51</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
 </table>
