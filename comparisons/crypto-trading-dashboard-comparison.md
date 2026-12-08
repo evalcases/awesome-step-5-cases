@@ -10,7 +10,7 @@ CryptoTitans1 (@CryptoTitans1) compared Step 5 and DeepSeek V4.1 Flash on the sa
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Tags | One-shot |
 | Author | [@CryptoTitans1](https://x.com/CryptoTitans1) |
-| Original post | 24k views · 170 likes · 31 reposts · 28 replies (as of 2026-12-07) |
+| Original post | 24k views · 171 likes · 31 reposts · 10 bookmarks · 27 replies (as of 2026-12-08) |
 
 ## Prompt
 
@@ -20,7 +20,7 @@ a fully interactive Crypto Trading Intelligence Dashboard — market charts, mul
 
 ## Side-by-side output
 
-[![Crypto Trading Intelligence Dashboard — watch on VibeBench](https://files.evalcases.com/cases/crypto-trading-dashboard-comparison/x-image-c28555b2fe22.jpg)](https://www.evalcases.com/cases/crypto-trading-dashboard-comparison)
+[![Crypto Trading Intelligence Dashboard — watch on VibeBench](https://files.evalcases.com/cases/crypto-trading-dashboard-comparison/poster-768be9026c28.jpg)](https://www.evalcases.com/cases/crypto-trading-dashboard-comparison)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/crypto-trading-dashboard-comparison)
 

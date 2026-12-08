@@ -20,7 +20,7 @@ Step 5 iterates for 80 rounds to recreate an 1980s Japanese cel-animation City P
 
 ## Output
 
-[![City Pop Cel Animation Recreated in Code — watch on VibeBench](https://files.evalcases.com/cases/city-pop-cel-animation-step-5/cover-47e6762c2845.jpg)](https://www.evalcases.com/cases/city-pop-cel-animation-step-5)
+[![City Pop Cel Animation Recreated in Code — watch on VibeBench](https://files.evalcases.com/cases/city-pop-cel-animation-step-5/poster-277372ba86f8.jpg)](https://www.evalcases.com/cases/city-pop-cel-animation-step-5)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/city-pop-cel-animation-step-5)
 
