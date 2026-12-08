@@ -49,9 +49,9 @@ When done, give me a short summary of what you built and any trade-offs.
 
 **Settings:** reasoning effort high
 
-[![Qissa Khwani Night Bazaar — play on EvalCases](https://files.evalcases.com/cases/qissa-khwani-night-bazaar/x-image-cd0ac339d2bc.jpg)](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
+[![Qissa Khwani Night Bazaar — watch on EvalCases](https://files.evalcases.com/cases/qissa-khwani-night-bazaar/x-image-cd0ac339d2bc.jpg)](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/qissa-khwani-night-bazaar) · [Video file](https://files.evalcases.com/cases/qissa-khwani-night-bazaar/x-video-01af99b8b5da.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
 
 **Run metrics:** total 2280.0s · 29700 output tokens
 

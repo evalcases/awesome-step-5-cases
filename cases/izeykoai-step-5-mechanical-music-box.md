@@ -13,9 +13,9 @@ iZeykoai (@iZeykoai) asks Step 5 for a walnut mechanical music box with a star-c
 
 ## Output
 
-[![Step 5: Interactive 3D Mechanical Music Box — play on EvalCases](https://files.evalcases.com/cases/izeykoai-step-5-mechanical-music-box/x-image-fc6691273c50.jpg)](https://www.evalcases.com/cases/izeykoai-step-5-mechanical-music-box)
+[![Step 5: Interactive 3D Mechanical Music Box — watch on EvalCases](https://files.evalcases.com/cases/izeykoai-step-5-mechanical-music-box/x-image-fc6691273c50.jpg)](https://www.evalcases.com/cases/izeykoai-step-5-mechanical-music-box)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/izeykoai-step-5-mechanical-music-box) · [Video file](https://files.evalcases.com/cases/izeykoai-step-5-mechanical-music-box/x-video-d22f253b98a3.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/izeykoai-step-5-mechanical-music-box)
 
 **Note:** Author shows Step 5 building and then fixing a meshing-gear mechanical music box in one HTML file.
 

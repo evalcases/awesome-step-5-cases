@@ -20,9 +20,9 @@ a fully interactive Crypto Trading Intelligence Dashboard — market charts, mul
 
 ## Side-by-side output
 
-[![Crypto Trading Intelligence Dashboard — play on EvalCases](https://files.evalcases.com/cases/crypto-trading-dashboard-comparison/x-image-c28555b2fe22.jpg)](https://www.evalcases.com/cases/crypto-trading-dashboard-comparison)
+[![Crypto Trading Intelligence Dashboard — watch on EvalCases](https://files.evalcases.com/cases/crypto-trading-dashboard-comparison/x-image-c28555b2fe22.jpg)](https://www.evalcases.com/cases/crypto-trading-dashboard-comparison)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/crypto-trading-dashboard-comparison) · [Video file](https://files.evalcases.com/cases/crypto-trading-dashboard-comparison/x-video-9d8b83f82793.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/crypto-trading-dashboard-comparison)
 
 ## What the author said
 

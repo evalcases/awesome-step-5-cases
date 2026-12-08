@@ -20,9 +20,9 @@ combine harvester in a wheat field, Three.js
 
 ## Side-by-side output
 
-[![Combine Harvester: HungerG vs DeepSeek — play on EvalCases](https://files.evalcases.com/cases/combine-harvester-vs-deepseek/video-1-poster-b106983cec1c.jpg)](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
+[![Combine Harvester: HungerG vs DeepSeek — watch on EvalCases](https://files.evalcases.com/cases/combine-harvester-vs-deepseek/video-1-poster-b106983cec1c.jpg)](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/combine-harvester-vs-deepseek) · [Video file](https://files.evalcases.com/cases/combine-harvester-vs-deepseek/video-1-11521ad2e92b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
 
 ## What the author said
 

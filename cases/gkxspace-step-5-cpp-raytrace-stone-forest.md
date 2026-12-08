@@ -13,9 +13,9 @@ gkxspace (@gkxspace) uses Step 5 (formerly HungerG) to write a C++ ray tracer fo
 
 ## Output
 
-[![Step 5: C++ Raytraced Stone Forest with Code-Synthesized Guzheng — play on EvalCases](https://files.evalcases.com/cases/gkxspace-step-5-cpp-raytrace-stone-forest/x-image-3c7a42e1010e.jpg)](https://www.evalcases.com/cases/gkxspace-step-5-cpp-raytrace-stone-forest)
+[![Step 5: C++ Raytraced Stone Forest with Code-Synthesized Guzheng — watch on EvalCases](https://files.evalcases.com/cases/gkxspace-step-5-cpp-raytrace-stone-forest/x-image-3c7a42e1010e.jpg)](https://www.evalcases.com/cases/gkxspace-step-5-cpp-raytrace-stone-forest)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/gkxspace-step-5-cpp-raytrace-stone-forest) · [Video file](https://files.evalcases.com/cases/gkxspace-step-5-cpp-raytrace-stone-forest/x-video-db9cda7f0a8d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gkxspace-step-5-cpp-raytrace-stone-forest)
 
 **Note:** Author credits Step 5 with writing a C++ ray tracer and code-synthesized guzheng for a fixed-geometry stone forest flythrough.
 

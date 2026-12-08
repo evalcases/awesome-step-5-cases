@@ -13,9 +13,9 @@ razaaitech (@razaaitech) guides Step 5 from a structured endless-runner prompt t
 
 ## Output
 
-[![Step 5: Interactive 3D Arcade Endless Runner — play on EvalCases](https://files.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner/x-image-09a871730342.jpg)](https://www.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner)
+[![Step 5: Interactive 3D Arcade Endless Runner — watch on EvalCases](https://files.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner/x-image-09a871730342.jpg)](https://www.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner) · [Video file](https://files.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner/x-video-bec81d6eeced.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner)
 
 **Note:** Author iterates a 3D arcade endless runner with Step 5, adding nitro, power-ups, and graphics without a full rewrite.
 

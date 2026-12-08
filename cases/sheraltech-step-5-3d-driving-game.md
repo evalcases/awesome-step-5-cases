@@ -13,9 +13,9 @@ SheralTech (@SheralTech) develops a functional 3D driving game with Step 5 in ab
 
 ## Output
 
-[![Step 5: 3D Driving Game in a $3 Session — play on EvalCases](https://files.evalcases.com/cases/sheraltech-step-5-3d-driving-game/x-image-67061916ed1b.jpg)](https://www.evalcases.com/cases/sheraltech-step-5-3d-driving-game)
+[![Step 5: 3D Driving Game in a $3 Session — watch on EvalCases](https://files.evalcases.com/cases/sheraltech-step-5-3d-driving-game/x-image-67061916ed1b.jpg)](https://www.evalcases.com/cases/sheraltech-step-5-3d-driving-game)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/sheraltech-step-5-3d-driving-game) · [Video file](https://files.evalcases.com/cases/sheraltech-step-5-3d-driving-game/x-video-650f65918278.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sheraltech-step-5-3d-driving-game)
 
 **Note:** Author credits Step 5 with a ~75-minute, $3.05 session that produced a playable 3D driving game.
 

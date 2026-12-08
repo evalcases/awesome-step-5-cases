@@ -14,9 +14,9 @@ neviannn (@neviannn) has Step 5 drive Blender over MCP to build Night Mile, a ra
 
 ## Output
 
-[![Step 5: Rainy Night Mile Gas Station in Blender — play on EvalCases](https://files.evalcases.com/cases/neviannn-step-5-rainy-gas-station-blender/x-image-3570b9cefda2.jpg)](https://www.evalcases.com/cases/neviannn-step-5-rainy-gas-station-blender)
+[![Step 5: Rainy Night Mile Gas Station in Blender — watch on EvalCases](https://files.evalcases.com/cases/neviannn-step-5-rainy-gas-station-blender/x-image-3570b9cefda2.jpg)](https://www.evalcases.com/cases/neviannn-step-5-rainy-gas-station-blender)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/neviannn-step-5-rainy-gas-station-blender) · [Video file](https://files.evalcases.com/cases/neviannn-step-5-rainy-gas-station-blender/x-video-fd7ba3ea02ae.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/neviannn-step-5-rainy-gas-station-blender)
 
 **Note:** Author walks through Step 5 building the Night Mile rainy gas station diorama in Blender via MCP.
 

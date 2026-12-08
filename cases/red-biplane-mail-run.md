@@ -21,9 +21,9 @@ a little red biplane that delivers the mail by flying through golden rings on a 
 
 **Settings:** reasoning effort default
 
-[![Red Biplane Mail Run — play on EvalCases](https://files.evalcases.com/cases/red-biplane-mail-run/video-1-poster-fb1f556630ee.jpg)](https://www.evalcases.com/cases/red-biplane-mail-run)
+[![Red Biplane Mail Run — watch on EvalCases](https://files.evalcases.com/cases/red-biplane-mail-run/video-1-poster-fb1f556630ee.jpg)](https://www.evalcases.com/cases/red-biplane-mail-run)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/red-biplane-mail-run) · [Video file](https://files.evalcases.com/cases/red-biplane-mail-run/video-1-MLUdQh7t1lOllgJc.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/red-biplane-mail-run)
 
 **Run metrics:** $0.3400
 

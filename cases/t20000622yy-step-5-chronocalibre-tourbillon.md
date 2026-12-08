@@ -14,9 +14,9 @@ A real-time 120fps Three.js Swiss flying tourbillon lab built in pure code by St
 
 ## Output
 
-[![Step 5 ChronoCalibre Flying Tourbillon Lab — play on EvalCases](https://files.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon/x-image-5d1e845a848d.jpg)](https://www.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon)
+[![Step 5 ChronoCalibre Flying Tourbillon Lab — watch on EvalCases](https://files.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon/x-image-5d1e845a848d.jpg)](https://www.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon) · [Video file](https://files.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon/x-video-a2e06f0a3f6d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon)
 
 [![Step 5 ChronoCalibre Flying Tourbillon Lab](https://files.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon/x-image-77833a2d4310.jpg)](https://www.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon)
 

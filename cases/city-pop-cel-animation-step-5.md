@@ -20,7 +20,9 @@ Step 5 iterates for 80 rounds to recreate an 1980s Japanese cel-animation City P
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/city-pop-cel-animation-step-5) · [Video file](https://files.evalcases.com/cases/city-pop-cel-animation-step-5/x-video-769f389d7f80.mp4)
+[![City Pop Cel Animation Recreated in Code — watch on EvalCases](https://files.evalcases.com/cases/city-pop-cel-animation-step-5/cover-47e6762c2845.jpg)](https://www.evalcases.com/cases/city-pop-cel-animation-step-5)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/city-pop-cel-animation-step-5)
 
 **Note:** Author says the agent iterated 80 rounds, comparing against the original after each round.
 

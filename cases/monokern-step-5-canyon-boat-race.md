@@ -13,9 +13,9 @@ monokern (@monokern) starts a browser boat race on Step 5 at xhigh effort, then 
 
 ## Output
 
-[![Step 5: Canyon Speedboat Race from References — play on EvalCases](https://files.evalcases.com/cases/monokern-step-5-canyon-boat-race/x-image-b6c8897542e2.jpg)](https://www.evalcases.com/cases/monokern-step-5-canyon-boat-race)
+[![Step 5: Canyon Speedboat Race from References — watch on EvalCases](https://files.evalcases.com/cases/monokern-step-5-canyon-boat-race/x-image-b6c8897542e2.jpg)](https://www.evalcases.com/cases/monokern-step-5-canyon-boat-race)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/monokern-step-5-canyon-boat-race) · [Video file](https://files.evalcases.com/cases/monokern-step-5-canyon-boat-race/x-video-91886e5ab244.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/monokern-step-5-canyon-boat-race)
 
 **Note:** Author shows a canyon speedboat race refined with Step 5 from a browser prototype plus reference media and assets.
 
