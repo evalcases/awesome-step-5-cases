@@ -1,0 +1,30 @@
+# City Pop Cel Animation Recreated in Code
+
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/city-pop-cel-animation-step-5
+
+Step 5 iterates for 80 rounds to recreate an 1980s Japanese cel-animation City Pop clip in HTML, JavaScript, and Canvas 2D, shown side by side with the original.
+
+| | |
+|---|---|
+| Model | [Step 5](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Tags | Canvas |
+| Author | [@Saccc_c](https://x.com/Saccc_c) |
+| Original post | 144k views · 941 likes · 108 reposts · 54 replies (as of 2026-12-07) |
+
+## Prompt
+
+```text
+要求 Agent 自己拆解方案进行 1:1 复刻，每一轮完成后和原片对比，若没有达到原片的水准就继续迭代
+```
+
+## Output
+
+▶ [Watch on EvalCases](https://www.evalcases.com/cases/city-pop-cel-animation-step-5) · [Video file](https://files.evalcases.com/cases/city-pop-cel-animation-step-5/x-video-769f389d7f80.mp4)
+
+**Note:** Author says the agent iterated 80 rounds, comparing against the original after each round.
+
+---
+[Original post](https://x.com/Saccc_c/status/2128368640344924161) by @Saccc_c · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/city-pop-cel-animation-step-5)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-step-5-cases/issues/new)._
