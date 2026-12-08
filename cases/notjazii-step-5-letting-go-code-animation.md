@@ -13,7 +13,7 @@ notjazii (@notjazii) asks Step 5 for an animation about “letting go”; after 
 
 ## Output
 
-[![Step 5: Code-Only Animation About Letting Go — watch on EvalCases](https://files.evalcases.com/cases/notjazii-step-5-letting-go-code-animation/x-image-6ee7aeffc96f.jpg)](https://www.evalcases.com/cases/notjazii-step-5-letting-go-code-animation)
+[![Step 5: Code-Only Animation About Letting Go — watch on EvalCases](../assets/notjazii-step-5-letting-go-code-animation.jpg)](https://www.evalcases.com/cases/notjazii-step-5-letting-go-code-animation)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/notjazii-step-5-letting-go-code-animation)
 
