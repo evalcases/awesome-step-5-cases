@@ -9,7 +9,7 @@ gkxspace (@gkxspace) uses Step 5 (formerly HungerG) to write a C++ ray tracer fo
 | Model | [Step 5](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@gkxspace](https://x.com/gkxspace) |
-| Original post | 134k views · 869 likes · 42 reposts · 77 replies (as of 2026-12-07) |
+| Original post | 134k views · 871 likes · 42 reposts · 248 bookmarks · 77 replies (as of 2026-12-08) |
 
 ## Output
 
