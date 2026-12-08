@@ -1,6 +1,6 @@
 # Qissa Khwani Night Bazaar
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/qissa-khwani-night-bazaar
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/qissa-khwani-night-bazaar
 
 Z-Coder (@codedailyML) used one Step 5 run in Claude Code (high effort, about 29.7k output tokens, 38 minutes, no "continue") to build a cinematic 3D website of Qissa Khwani, the old storytellers' bazaar in Peshawar, at night — lanterns, chai steam, textile stalls, and the whole street in a single HTML file with no pre-made 3D assets. After writing the page, the model opened it in headless Chrome, tested scroll, free-fly, and mobile, then cleaned up its test files. Source: https://x.com/codedailyML/status/2127819363910832256
 
@@ -49,15 +49,15 @@ When done, give me a short summary of what you built and any trade-offs.
 
 **Settings:** reasoning effort high
 
-[![Qissa Khwani Night Bazaar — watch on EvalCases](https://files.evalcases.com/cases/qissa-khwani-night-bazaar/x-image-cd0ac339d2bc.jpg)](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
+[![Qissa Khwani Night Bazaar — watch on VibeBench](https://files.evalcases.com/cases/qissa-khwani-night-bazaar/x-image-cd0ac339d2bc.jpg)](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
 
 **Run metrics:** total 2280.0s · 29700 output tokens
 
 **Note:** Original run from @codedailyML, Step 5 in Claude Code, high effort, 1 run. Author reported ~29.7k output tokens and 38 minutes. After writing the page, the model tested it in headless Chrome (scroll, animations, free-fly, mobile), fixed failures, and cleaned up test files. The author said they did not type "continue" once. The one-shot tag was omitted because the post says "One prompt" rather than a keyword the intake checker accepts.
 
 ---
-[Original post](https://x.com/codedailyML/status/2127819363910832256) by @codedailyML · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
+[Original post](https://x.com/codedailyML/status/2127819363910832256) by @codedailyML · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/qissa-khwani-night-bazaar)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-step-5-cases/issues/new)._
