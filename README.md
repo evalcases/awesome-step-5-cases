@@ -1,4 +1,4 @@
-# Awesome Step 5 cases
+# Awesome Step 5 cases: examples & prompts
 
 > “Our flagship for agentic work, built to deliver frontier intelligence for everyday productivity.” — [StepFun](https://x.com/StepFun_ai/status/2127593712020799889)
 
