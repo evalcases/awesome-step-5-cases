@@ -11,7 +11,7 @@ The best real-world Step 5 outputs people posted, picked by [EvalCases](https://
 **Code names:** HungerG (tested anonymously before launch)  
 **On EvalCases:** https://www.evalcases.com/models/step-5
 
-## Cases (14)
+## Cases (27)
 
 <table>
 <tr>
@@ -34,11 +34,30 @@ The best real-world Step 5 outputs people posted, picked by [EvalCases](https://
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-step-5-2128339442448699896"><img src="assets/thumbs/gapscan-step-5-2128339442448699896.jpg" width="200" alt="Step 5: Step 5 (formerly anonymous HungerG) built this interactive 3D Victoria"></a><br><a href="cases/gapscan-step-5-2128339442448699896.md">Step 5: Step 5 (formerly anonymous HungerG) built this interactive 3D Victoria</a> · 👍 60</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xkaero-step-5-vice-city-browser-game"><img src="assets/thumbs/0xkaero-step-5-vice-city-browser-game.jpg" width="200" alt="Step 5: 1986 Vice City-Inspired Browser Game"></a><br><a href="cases/0xkaero-step-5-vice-city-browser-game.md">Step 5: 1986 Vice City-Inspired Browser Game</a> · 👍 45</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-step-5-2129240149733327352"><img src="assets/thumbs/gapscan-step-5-2129240149733327352.jpg" width="200" alt="Step 5: Meet Step 5, StepFun's new open-weight flagship for agentic work: fron"></a><br><a href="cases/gapscan-step-5-2129240149733327352.md">Step 5: Meet Step 5, StepFun's new open-weight flagship for agentic work: fron</a> · 👍 89</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/azedai-step-5-interactive-experience-walkthroughs"><img src="assets/thumbs/azedai-step-5-interactive-experience-walkthroughs.jpg" width="200" alt="Step 5: Interactive Experience Walkthroughs"></a><br><a href="cases/azedai-step-5-interactive-experience-walkthroughs.md">Step 5: Interactive Experience Walkthroughs</a> · 👍 76</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hungerg-3d-test"><img src="assets/thumbs/hungerg-3d-test.jpg" width="200" alt="HungerG 3D Test Clip"></a><br><a href="cases/hungerg-3d-test.md">HungerG 3D Test Clip</a> · 👍 86</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mengto-step-5-three-landing-pages"><img src="assets/thumbs/mengto-step-5-three-landing-pages.jpg" width="200" alt="Step 5 Three Walkable Landing Pages"></a><br><a href="cases/mengto-step-5-three-landing-pages.md">Step 5 Three Walkable Landing Pages</a> · 👍 31</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lexnlin-step-5-canyon-film-code"><img src="assets/thumbs/lexnlin-step-5-canyon-film-code.jpg" width="200" alt="Step 5: Canyon Film Built Entirely in Code"></a><br><a href="cases/lexnlin-step-5-canyon-film-code.md">Step 5: Canyon Film Built Entirely in Code</a> · 👍 58</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-step-5-2128332435142377857"><img src="assets/thumbs/gapscan-step-5-2128332435142377857.jpg" width="200" alt="Step 5: 全网刷屏的 HungerG 身份终于揭晓了！原来是阶跃星辰"></a><br><a href="cases/gapscan-step-5-2128332435142377857.md">Step 5: 全网刷屏的 HungerG 身份终于揭晓了！原来是阶跃星辰</a> · 👍 32</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fusion-energy-explainer"><img src="assets/thumbs/fusion-energy-explainer.jpg" width="200" alt="Fusion Energy Explainer"></a><br><a href="cases/fusion-energy-explainer.md">Fusion Energy Explainer</a> · 👍 66</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-step-5-2127438869499191616"><img src="assets/thumbs/gapscan-step-5-2127438869499191616.jpg" width="200" alt="Step 5: Step 5 vs GLM 5.4 Max 👀"></a><br><a href="cases/gapscan-step-5-2127438869499191616.md">Step 5: Step 5 vs GLM 5.4 Max 👀</a> · 👍 43</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-step-5-2127642785079517499"><img src="assets/thumbs/gapscan-step-5-2127642785079517499.jpg" width="200" alt="Step 5: Step 5 built a frozen palace diorama in one prompt"></a><br><a href="cases/gapscan-step-5-2127642785079517499.md">Step 5: Step 5 built a frozen palace diorama in one prompt</a> · 👍 36</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon"><img src="assets/thumbs/t20000622yy-step-5-chronocalibre-tourbillon.jpg" width="200" alt="Step 5 ChronoCalibre Flying Tourbillon Lab"></a><br><a href="cases/t20000622yy-step-5-chronocalibre-tourbillon.md">Step 5 ChronoCalibre Flying Tourbillon Lab</a> · 👍 31</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunset-bay-open-world-city"><img src="assets/thumbs/sunset-bay-open-world-city.jpg" width="200" alt="Sunset Bay Open-World City"></a><br><a href="cases/sunset-bay-open-world-city.md">Sunset Bay Open-World City</a> · 👍 41</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hex-6-delivery-drone"><img src="assets/thumbs/hex-6-delivery-drone.jpg" width="200" alt="HEX-6 Delivery Drone"></a><br><a href="cases/hex-6-delivery-drone.md">HEX-6 Delivery Drone</a> · 👍 34</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alex-prompter-step-5-collapse-run"><img src="assets/thumbs/alex-prompter-step-5-collapse-run.jpg" width="200" alt="Step 5: Collapse Run Endless Runner"></a><br><a href="cases/alex-prompter-step-5-collapse-run.md">Step 5: Collapse Run Endless Runner</a> · 👍 17</td>
 </tr>
 </table>
 
-## Comparisons (9)
+## Comparisons (10)
 
 Step 5 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -56,6 +75,7 @@ Step 5 side by side with other models. Each comparison also appears in the other
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sakura-viaduct"><img src="assets/thumbs/sakura-viaduct.jpg" width="200" alt="Sakura Viaduct"></a><br><a href="comparisons/sakura-viaduct.md">Sakura Viaduct</a> · 👍 59</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dyfwsammy-glm-5-4-vs-step-5-jet-engine"><img src="assets/thumbs/dyfwsammy-glm-5-4-vs-step-5-jet-engine.jpg" width="200" alt="GLM 5.4 vs Step 5: Jet Engine Blueprint"></a><br><a href="comparisons/dyfwsammy-glm-5-4-vs-step-5-jet-engine.md">GLM 5.4 vs Step 5: Jet Engine Blueprint</a> · 👍 47</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
 </table>
