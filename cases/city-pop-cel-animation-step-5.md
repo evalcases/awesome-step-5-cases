@@ -10,7 +10,7 @@ Step 5 iterates for 80 rounds to recreate an 1980s Japanese cel-animation City P
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Canvas |
 | Author | [@Saccc_c](https://x.com/Saccc_c) |
-| Original post | 144k views · 941 likes · 108 reposts · 54 replies (as of 2026-12-07) |
+| Original post | 147k views · 949 likes · 109 reposts · 1k bookmarks · 56 replies (as of 2026-12-08) |
 
 ## Prompt
 

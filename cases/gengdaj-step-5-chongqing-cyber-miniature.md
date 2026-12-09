@@ -10,7 +10,7 @@ gengdaJ (@gengdaJ) runs Step 5 (formerly HungerG) with the yichen-worldforge-3d 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@gengdaJ](https://x.com/gengdaJ) |
-| Original post | 41k views · 114 likes · 15 reposts · 102 bookmarks · 49 replies (as of 2026-12-08) |
+| Original post | 42k views · 114 likes · 15 reposts · 102 bookmarks · 49 replies (as of 2026-12-09) |
 
 ## Output
 
