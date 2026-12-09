@@ -1,6 +1,6 @@
 # Lavender Mill
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/lavender-mill
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/lavender-mill
 
 A lavender-field mill scene built as a live 60 fps Three.js world with zero textures and no external 3D assets, in a single self-contained HTML file.
 
@@ -14,9 +14,9 @@ A lavender-field mill scene built as a live 60 fps Three.js world with zero text
 
 ## Side-by-side output
 
-[![Lavender Mill — watch on VibeBench](https://files.evalcases.com/cases/lavender-mill/video-1-poster-a34d006a0560.jpg)](https://www.evalcases.com/cases/lavender-mill)
+[![Lavender Mill — watch on EvalCases](https://files.evalcases.com/cases/lavender-mill/video-1-poster-a34d006a0560.jpg)](https://www.evalcases.com/cases/lavender-mill)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/lavender-mill)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/lavender-mill)
 
 ## What the author said
 
@@ -31,6 +31,6 @@ A lavender-field mill scene built as a live 60 fps Three.js world with zero text
 > OpenCode Go subscribers can test HungerG free this week, and it's free on Qoder until Nov 30.
 
 ---
-[Original post](https://x.com/superalesha/status/2125959708808757405) by @superalesha · added to VibeBench on 2026-12-01 · [View on evalcases.com](https://www.evalcases.com/cases/lavender-mill)
+[Original post](https://x.com/superalesha/status/2125959708808757405) by @superalesha · added to EvalCases on 2026-12-01 · [View on evalcases.com](https://www.evalcases.com/cases/lavender-mill)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-step-5-cases/issues/new)._

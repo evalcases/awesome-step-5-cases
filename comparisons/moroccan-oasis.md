@@ -1,6 +1,6 @@
 # Moroccan Oasis
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/moroccan-oasis
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/moroccan-oasis
 
 A Moroccan oasis scene built as a live 60 fps Three.js world with zero textures and no external 3D assets, in a single self-contained HTML file.
 
@@ -14,9 +14,9 @@ A Moroccan oasis scene built as a live 60 fps Three.js world with zero textures 
 
 ## Side-by-side output
 
-[![Moroccan Oasis — watch on VibeBench](https://files.evalcases.com/cases/moroccan-oasis/video-1-poster-c8ee6671ae44.jpg)](https://www.evalcases.com/cases/moroccan-oasis)
+[![Moroccan Oasis — watch on EvalCases](https://files.evalcases.com/cases/moroccan-oasis/video-1-poster-c8ee6671ae44.jpg)](https://www.evalcases.com/cases/moroccan-oasis)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/moroccan-oasis)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/moroccan-oasis)
 
 ## What the author said
 
@@ -31,6 +31,6 @@ A Moroccan oasis scene built as a live 60 fps Three.js world with zero textures 
 > OpenCode Go subscribers can test HungerG free this week, and it's free on Qoder until Nov 30.
 
 ---
-[Original post](https://x.com/superalesha/status/2125959708808757405) by @superalesha · added to VibeBench on 2026-12-01 · [View on evalcases.com](https://www.evalcases.com/cases/moroccan-oasis)
+[Original post](https://x.com/superalesha/status/2125959708808757405) by @superalesha · added to EvalCases on 2026-12-01 · [View on evalcases.com](https://www.evalcases.com/cases/moroccan-oasis)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-step-5-cases/issues/new)._

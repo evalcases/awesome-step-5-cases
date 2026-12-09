@@ -1,6 +1,6 @@
 # Combine Harvester: HungerG vs DeepSeek
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/combine-harvester-vs-deepseek
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/combine-harvester-vs-deepseek
 
 A Three.js combine harvester working through a wheat field, comparing HungerG Free (Step 5) against DeepSeek V4.1 Flash on the same prompt.
 
@@ -20,9 +20,9 @@ combine harvester in a wheat field, Three.js
 
 ## Side-by-side output
 
-[![Combine Harvester: HungerG vs DeepSeek — watch on VibeBench](https://files.evalcases.com/cases/combine-harvester-vs-deepseek/video-1-poster-b106983cec1c.jpg)](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
+[![Combine Harvester: HungerG vs DeepSeek — watch on EvalCases](https://files.evalcases.com/cases/combine-harvester-vs-deepseek/video-1-poster-b106983cec1c.jpg)](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
 
 ## What the author said
 
@@ -38,6 +38,6 @@ combine harvester in a wheat field, Three.js
 > Different effort settings, so not a perfectly even fight. Which one would you pick?
 
 ---
-[Original post](https://x.com/LatentOperatorX/status/2125112289804063211) by @LatentOperatorX · added to VibeBench on 2026-12-01 · [View on evalcases.com](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
+[Original post](https://x.com/LatentOperatorX/status/2125112289804063211) by @LatentOperatorX · added to EvalCases on 2026-12-01 · [View on evalcases.com](https://www.evalcases.com/cases/combine-harvester-vs-deepseek)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-step-5-cases/issues/new)._

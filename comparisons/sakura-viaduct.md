@@ -1,6 +1,6 @@
 # Sakura Viaduct
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/sakura-viaduct
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/sakura-viaduct
 
 A cherry-blossom viaduct scene built as a live 60 fps Three.js world with zero textures and no external 3D assets, in a single self-contained HTML file.
 
@@ -14,9 +14,9 @@ A cherry-blossom viaduct scene built as a live 60 fps Three.js world with zero t
 
 ## Side-by-side output
 
-[![Sakura Viaduct — watch on VibeBench](https://files.evalcases.com/cases/sakura-viaduct/video-1-poster-b4a34cfdd149.jpg)](https://www.evalcases.com/cases/sakura-viaduct)
+[![Sakura Viaduct — watch on EvalCases](https://files.evalcases.com/cases/sakura-viaduct/video-1-poster-b4a34cfdd149.jpg)](https://www.evalcases.com/cases/sakura-viaduct)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/sakura-viaduct)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sakura-viaduct)
 
 ## What the author said
 
@@ -31,6 +31,6 @@ A cherry-blossom viaduct scene built as a live 60 fps Three.js world with zero t
 > OpenCode Go subscribers can test HungerG free this week, and it's free on Qoder until Nov 30.
 
 ---
-[Original post](https://x.com/superalesha/status/2125959708808757405) by @superalesha · added to VibeBench on 2026-12-01 · [View on evalcases.com](https://www.evalcases.com/cases/sakura-viaduct)
+[Original post](https://x.com/superalesha/status/2125959708808757405) by @superalesha · added to EvalCases on 2026-12-01 · [View on evalcases.com](https://www.evalcases.com/cases/sakura-viaduct)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-step-5-cases/issues/new)._
