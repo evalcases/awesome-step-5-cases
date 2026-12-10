@@ -9,7 +9,7 @@ dyfwsammy compared GLM 5.4 building a jet engine with Step 5 building the whole 
 | Models | [GLM-5.4](https://github.com/evalcases/awesome-glm-5-4-cases) vs [Step 5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@dyfwsammy](https://x.com/dyfwsammy) |
-| Original post | 15k views · 47 likes · 15 reposts · 6 bookmarks · 7 replies (as of 2026-12-08) |
+| Original post | 15k views · 47 likes · 15 reposts · 6 bookmarks · 7 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 

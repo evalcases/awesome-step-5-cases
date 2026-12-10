@@ -10,7 +10,7 @@ alex_prompter asked StepFun's Step 5 to build Collapse Run, a playable Three.js 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@alex_prompter](https://x.com/alex_prompter) |
-| Original post | 6.3k views · 17 likes · 8 reposts · 0 bookmarks · 2 replies (as of 2026-12-08) |
+| Original post | 7.9k views · 20 likes · 8 reposts · 0 bookmarks · 3 replies (as of 2026-12-09) |
 
 ## Output
 
