@@ -9,7 +9,7 @@ MengTo made three landing pages with Step 5, including a walkable lake with wate
 | Model | [Step 5](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@MengTo](https://x.com/MengTo) |
-| Original post | 6.7k views · 31 likes · 4 reposts · 27 bookmarks · 10 replies (as of 2026-12-08) |
+| Original post | 7.2k views · 31 likes · 4 reposts · 27 bookmarks · 11 replies (as of 2026-12-11) |
 
 ## Output
 
