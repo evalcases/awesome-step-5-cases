@@ -10,7 +10,7 @@ A real-time 120fps Three.js Swiss flying tourbillon lab built in pure code by St
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@t20000622yy](https://x.com/t20000622yy) |
-| Original post | 5.5k views · 31 likes · 4 reposts · 12 bookmarks · 5 replies (as of 2026-12-08) |
+| Original post | 5.7k views · 32 likes · 4 reposts · 12 bookmarks · 6 replies (as of 2026-12-11) |
 
 ## Output
 
