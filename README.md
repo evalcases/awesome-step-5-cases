@@ -70,9 +70,9 @@ Step 5 side by side with other models. Each comparison also appears in the other
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moroccan-oasis"><img src="assets/thumbs/moroccan-oasis.jpg" width="200" alt="Moroccan Oasis"></a><br><a href="comparisons/moroccan-oasis.md">Moroccan Oasis</a> · 👍 59</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-rain-noodle"><img src="assets/thumbs/neon-rain-noodle.jpg" width="200" alt="Neon Rain Noodle"></a><br><a href="comparisons/neon-rain-noodle.md">Neon Rain Noodle</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sakura-viaduct"><img src="assets/thumbs/sakura-viaduct.jpg" width="200" alt="Sakura Viaduct"></a><br><a href="comparisons/sakura-viaduct.md">Sakura Viaduct</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lavender-mill"><img src="assets/thumbs/lavender-mill.jpg" width="200" alt="Lavender Mill"></a><br><a href="comparisons/lavender-mill.md">Lavender Mill</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-rain-noodle"><img src="assets/thumbs/neon-rain-noodle.jpg" width="200" alt="Neon Rain Noodle"></a><br><a href="comparisons/neon-rain-noodle.md">Neon Rain Noodle</a> · 👍 59</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dyfwsammy-glm-5-4-vs-step-5-jet-engine"><img src="assets/thumbs/dyfwsammy-glm-5-4-vs-step-5-jet-engine.jpg" width="200" alt="GLM 5.4 vs Step 5: Jet Engine Blueprint"></a><br><a href="comparisons/dyfwsammy-glm-5-4-vs-step-5-jet-engine.md">GLM 5.4 vs Step 5: Jet Engine Blueprint</a> · 👍 47</td>
