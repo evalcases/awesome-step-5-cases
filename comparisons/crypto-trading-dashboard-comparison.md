@@ -10,7 +10,7 @@ CryptoTitans1 (@CryptoTitans1) compared Step 5 and DeepSeek V4.1 Flash on the sa
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Tags | One-shot |
 | Author | [@CryptoTitans1](https://x.com/CryptoTitans1) |
-| Original post | 24k views · 170 likes · 30 reposts · 10 bookmarks · 27 replies (as of 2026-12-11) |
+| Original post | 24k views · 170 likes · 30 reposts · 10 bookmarks · 27 replies (as of 2026-12-12) |
 
 ## Prompt
 

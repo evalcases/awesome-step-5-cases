@@ -9,7 +9,7 @@ iZeykoai (@iZeykoai) asks Step 5 for a walnut mechanical music box with a star-c
 | Model | [Step 5](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@iZeykoai](https://x.com/iZeykoai) |
-| Original post | 59k views · 29 likes · 48 reposts · 49 bookmarks · 4 replies (as of 2026-12-09) |
+| Original post | 60k views · 105 likes · 47 reposts · 49 bookmarks · 4 replies (as of 2026-12-11) |
 
 ## Output
 

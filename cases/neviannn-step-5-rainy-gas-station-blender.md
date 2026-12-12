@@ -10,7 +10,7 @@ neviannn (@neviannn) has Step 5 drive Blender over MCP to build Night Mile, a ra
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender, Shader |
 | Author | [@neviannn](https://x.com/neviannn) |
-| Original post | 4.6k views · 70 likes · 2 reposts · 60 bookmarks · 5 replies (as of 2026-12-09) |
+| Original post | 4.6k views · 70 likes · 2 reposts · 60 bookmarks · 5 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -9,7 +9,7 @@ razaaitech (@razaaitech) guides Step 5 from a structured endless-runner prompt t
 | Model | [Step 5](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@razaaitech](https://x.com/razaaitech) |
-| Original post | 30k views · 275 likes · 89 reposts · 2 bookmarks · 34 replies (as of 2026-12-09) |
+| Original post | 32k views · 278 likes · 90 reposts · 2 bookmarks · 35 replies (as of 2026-12-11) |
 
 ## Output
 
