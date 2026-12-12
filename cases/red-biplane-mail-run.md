@@ -9,7 +9,7 @@ A playable 3D mail-delivery game: a little red biplane flies through golden ring
 | Model | [Step 5](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@socialwithaayan](https://x.com/socialwithaayan) |
-| Original post | 56k views · 174 likes · 18 reposts · 92 bookmarks · 15 replies (as of 2026-12-11) |
+| Original post | 56k views · 173 likes · 18 reposts · 92 bookmarks · 15 replies (as of 2026-12-12) |
 
 ## Prompt
 
