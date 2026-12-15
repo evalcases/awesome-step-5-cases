@@ -13,9 +13,9 @@ Zgh024 (@Zgh024) builds a playable pixel-art snowball fight with Step-5 and Step
 
 ## Output
 
-[![Step 5: Playable Pixel-Art Snowball Fight — watch on EvalCases](https://files.evalcases.com/cases/zgh024-step-5-pixel-snowball-fight/x-image-9cd6b567ab48.jpg)](https://www.evalcases.com/cases/zgh024-step-5-pixel-snowball-fight)
+[![Step 5: Playable Pixel-Art Snowball Fight](https://files.evalcases.com/cases/zgh024-step-5-pixel-snowball-fight/x-image-9cd6b567ab48.jpg)](https://www.evalcases.com/cases/zgh024-step-5-pixel-snowball-fight)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zgh024-step-5-pixel-snowball-fight)
+[Output link](https://warm-harbor-9e09.page.stepcloud.com/)
 
 **Note:** Author ships a playable pixel snowball fight built with Step-5 and StepCode.
 
