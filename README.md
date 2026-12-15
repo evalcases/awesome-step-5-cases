@@ -11,7 +11,7 @@ The best real-world Step 5 outputs people posted, picked by [EvalCases](https://
 **Code names:** HungerG (tested anonymously before launch)  
 **On EvalCases:** https://www.evalcases.com/models/step-5
 
-## Cases (27)
+## Cases (28)
 
 <table>
 <tr>
@@ -22,8 +22,8 @@ The best real-world Step 5 outputs people posted, picked by [EvalCases](https://
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gengdaj-step-5-chongqing-cyber-miniature"><img src="assets/thumbs/gengdaj-step-5-chongqing-cyber-miniature.jpg" width="200" alt="Step 5: Chongqing Cyber Miniature World in Blender"></a><br><a href="cases/gengdaj-step-5-chongqing-cyber-miniature.md">Step 5: Chongqing Cyber Miniature World in Blender</a> · 👍 115</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner"><img src="assets/thumbs/razaaitech-step-5-arcade-endless-runner.jpg" width="200" alt="Step 5: Interactive 3D Arcade Endless Runner"></a><br><a href="cases/razaaitech-step-5-arcade-endless-runner.md">Step 5: Interactive 3D Arcade Endless Runner</a> · 👍 273</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sheraltech-step-5-3d-driving-game"><img src="assets/thumbs/sheraltech-step-5-3d-driving-game.jpg" width="200" alt="Step 5: 3D Driving Game in a $3 Session"></a><br><a href="cases/sheraltech-step-5-3d-driving-game.md">Step 5: 3D Driving Game in a $3 Session</a> · 👍 268</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/razaaitech-step-5-arcade-endless-runner"><img src="assets/thumbs/razaaitech-step-5-arcade-endless-runner.jpg" width="200" alt="Step 5: Interactive 3D Arcade Endless Runner"></a><br><a href="cases/razaaitech-step-5-arcade-endless-runner.md">Step 5: Interactive 3D Arcade Endless Runner</a> · 👍 271</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sheraltech-step-5-3d-driving-game"><img src="assets/thumbs/sheraltech-step-5-3d-driving-game.jpg" width="200" alt="Step 5: 3D Driving Game in a $3 Session"></a><br><a href="cases/sheraltech-step-5-3d-driving-game.md">Step 5: 3D Driving Game in a $3 Session</a> · 👍 269</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/izeykoai-step-5-mechanical-music-box"><img src="assets/thumbs/izeykoai-step-5-mechanical-music-box.jpg" width="200" alt="Step 5: Interactive 3D Mechanical Music Box"></a><br><a href="cases/izeykoai-step-5-mechanical-music-box.md">Step 5: Interactive 3D Mechanical Music Box</a> · 👍 105</td>
 </tr>
 <tr>
@@ -53,6 +53,7 @@ The best real-world Step 5 outputs people posted, picked by [EvalCases](https://
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunset-bay-open-world-city"><img src="assets/thumbs/sunset-bay-open-world-city.jpg" width="200" alt="Sunset Bay Open-World City"></a><br><a href="cases/sunset-bay-open-world-city.md">Sunset Bay Open-World City</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hex-6-delivery-drone"><img src="assets/thumbs/hex-6-delivery-drone.jpg" width="200" alt="HEX-6 Delivery Drone"></a><br><a href="cases/hex-6-delivery-drone.md">HEX-6 Delivery Drone</a> · 👍 34</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zgh024-step-5-pixel-snowball-fight"><img src="assets/thumbs/zgh024-step-5-pixel-snowball-fight.jpg" width="200" alt="Step 5: Playable Pixel-Art Snowball Fight"></a><br><a href="cases/zgh024-step-5-pixel-snowball-fight.md">Step 5: Playable Pixel-Art Snowball Fight</a> · 👍 14</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alex-prompter-step-5-collapse-run"><img src="assets/thumbs/alex-prompter-step-5-collapse-run.jpg" width="200" alt="Step 5: Collapse Run Endless Runner"></a><br><a href="cases/alex-prompter-step-5-collapse-run.md">Step 5: Collapse Run Endless Runner</a> · 👍 20</td>
 </tr>
 </table>
