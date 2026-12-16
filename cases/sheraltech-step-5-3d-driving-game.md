@@ -9,7 +9,7 @@ SheralTech (@SheralTech) develops a functional 3D driving game with Step 5 in ab
 | Model | [Step 5](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@SheralTech](https://x.com/SheralTech) |
-| Original post | 23k views · 269 likes · 85 reposts · 2 bookmarks · 51 replies (as of 2026-12-15) |
+| Original post | 23k views · 268 likes · 85 reposts · 2 bookmarks · 52 replies (as of 2026-12-16) |
 
 ## Output
 

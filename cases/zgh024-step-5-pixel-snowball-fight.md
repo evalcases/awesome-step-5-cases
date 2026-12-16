@@ -9,7 +9,7 @@ Zgh024 (@Zgh024) builds a playable pixel-art snowball fight with Step-5 and Step
 | Model | [Step 5](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Zgh024](https://x.com/Zgh024) |
-| Original post | 5.1k views · 14 likes · 0 reposts · 3 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 5.1k views · 14 likes · 0 reposts · 3 bookmarks · 4 replies (as of 2026-12-16) |
 
 ## Output
 
