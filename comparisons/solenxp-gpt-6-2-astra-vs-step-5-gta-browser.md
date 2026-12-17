@@ -9,7 +9,7 @@ Solenxp compared GPT-6.2 Astra and Step 5 on GTA-style browser city builds, with
 | Models | [GPT-6.2 Astra](https://github.com/evalcases/awesome-gpt-6-2-astra-cases) vs [Step 5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Solenxp](https://x.com/Solenxp) |
-| Original post | 24k views · 68 likes · 4 reposts · 41 bookmarks · 4 replies (as of 2026-12-16) |
+| Original post | 24k views · 68 likes · 4 reposts · 41 bookmarks · 4 replies (as of 2026-12-17) |
 
 ## Side-by-side output
 
