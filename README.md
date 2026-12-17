@@ -58,7 +58,7 @@ The best real-world Step 5 outputs people posted, picked by [EvalCases](https://
 </tr>
 </table>
 
-## Comparisons (10)
+## Comparisons (9)
 
 Step 5 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -77,13 +77,12 @@ Step 5 side by side with other models. Each comparison also appears in the other
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dyfwsammy-glm-5-4-vs-step-5-jet-engine"><img src="assets/thumbs/dyfwsammy-glm-5-4-vs-step-5-jet-engine.jpg" width="200" alt="GLM 5.4 vs Step 5: Jet Engine Blueprint"></a><br><a href="comparisons/dyfwsammy-glm-5-4-vs-step-5-jet-engine.md">GLM 5.4 vs Step 5: Jet Engine Blueprint</a> · 👍 47</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analyzestripes-pelican-four-model-oneshot"><img src="assets/thumbs/analyzestripes-pelican-four-model-oneshot.jpg" width="200" alt="Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans"></a><br><a href="comparisons/analyzestripes-pelican-four-model-oneshot.md">Step 5, Opus 5.5, DeepSeek V4.1 Flash and GLM 5.3 Flash One-shot Pelicans</a> · 👍 0</td>
 </tr>
 </table>
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
 
 ## Credit and removal
 
