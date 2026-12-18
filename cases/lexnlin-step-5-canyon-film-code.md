@@ -11,6 +11,12 @@ LexnLin showed a canyon film built with Step 5 entirely in code, with no premade
 | Author | [@LexnLin](https://x.com/LexnLin) |
 | Original post | 4.6k views · 59 likes · 1 reposts · 9 bookmarks · 10 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+recreate these with crazy realism, then a 50s video from different angles.
+```
+
 ## Output
 
 [![Step 5: Canyon Film Built Entirely in Code — watch on EvalCases](https://files.evalcases.com/cases/lexnlin-step-5-canyon-film-code/x-image-6fb0f2401b65.jpg)](https://www.evalcases.com/cases/lexnlin-step-5-canyon-film-code)
