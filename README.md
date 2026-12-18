@@ -76,7 +76,7 @@ Step 5 side by side with other models. Each comparison also appears in the other
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-rain-noodle"><img src="assets/thumbs/neon-rain-noodle.jpg" width="200" alt="Neon Rain Noodle"></a><br><a href="comparisons/neon-rain-noodle.md">Neon Rain Noodle</a> · 👍 59</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dyfwsammy-glm-5-4-vs-step-5-jet-engine"><img src="assets/thumbs/dyfwsammy-glm-5-4-vs-step-5-jet-engine.jpg" width="200" alt="GLM 5.4 vs Step 5: Jet Engine Blueprint"></a><br><a href="comparisons/dyfwsammy-glm-5-4-vs-step-5-jet-engine.md">GLM 5.4 vs Step 5: Jet Engine Blueprint</a> · 👍 47</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dyfwsammy-glm-5-4-vs-step-5-jet-engine"><img src="assets/thumbs/dyfwsammy-glm-5-4-vs-step-5-jet-engine.jpg" width="200" alt="GLM 5.4 vs Step 5: Jet Engine Blueprint"></a><br><a href="comparisons/dyfwsammy-glm-5-4-vs-step-5-jet-engine.md">GLM 5.4 vs Step 5: Jet Engine Blueprint</a> · 👍 46</td>
 </tr>
 </table>
 
