@@ -7,7 +7,7 @@
 The best real-world Step 5 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** StepFun  
-**Released:** 2026-11-30  
+**Released:** 2026-12-01  
 **Code names:** HungerG (tested anonymously before launch)  
 **On EvalCases:** https://www.evalcases.com/models/step-5
 
@@ -47,14 +47,14 @@ The best real-world Step 5 outputs people posted, picked by [EvalCases](https://
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fusion-energy-explainer"><img src="assets/thumbs/fusion-energy-explainer.jpg" width="200" alt="Fusion Energy Explainer"></a><br><a href="cases/fusion-energy-explainer.md">Fusion Energy Explainer</a> · 👍 66</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-step-5-2127438869499191616"><img src="assets/thumbs/gapscan-step-5-2127438869499191616.jpg" width="200" alt="Step 5: Step 5 vs GLM 5.4 Max 👀"></a><br><a href="cases/gapscan-step-5-2127438869499191616.md">Step 5: Step 5 vs GLM 5.4 Max 👀</a> · 👍 43</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon"><img src="assets/thumbs/t20000622yy-step-5-chronocalibre-tourbillon.jpg" width="200" alt="Step 5 ChronoCalibre Flying Tourbillon Lab"></a><br><a href="cases/t20000622yy-step-5-chronocalibre-tourbillon.md">Step 5 ChronoCalibre Flying Tourbillon Lab</a> · 👍 32</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-step-5-2127642785079517499"><img src="assets/thumbs/gapscan-step-5-2127642785079517499.jpg" width="200" alt="Step 5: Step 5 built a frozen palace diorama in one prompt"></a><br><a href="cases/gapscan-step-5-2127642785079517499.md">Step 5: Step 5 built a frozen palace diorama in one prompt</a> · 👍 36</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/t20000622yy-step-5-chronocalibre-tourbillon"><img src="assets/thumbs/t20000622yy-step-5-chronocalibre-tourbillon.jpg" width="200" alt="Step 5 ChronoCalibre Flying Tourbillon Lab"></a><br><a href="cases/t20000622yy-step-5-chronocalibre-tourbillon.md">Step 5 ChronoCalibre Flying Tourbillon Lab</a> · 👍 32</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunset-bay-open-world-city"><img src="assets/thumbs/sunset-bay-open-world-city.jpg" width="200" alt="Sunset Bay Open-World City"></a><br><a href="cases/sunset-bay-open-world-city.md">Sunset Bay Open-World City</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hex-6-delivery-drone"><img src="assets/thumbs/hex-6-delivery-drone.jpg" width="200" alt="HEX-6 Delivery Drone"></a><br><a href="cases/hex-6-delivery-drone.md">HEX-6 Delivery Drone</a> · 👍 34</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zgh024-step-5-pixel-snowball-fight"><img src="assets/thumbs/zgh024-step-5-pixel-snowball-fight.jpg" width="200" alt="Step 5: Playable Pixel-Art Snowball Fight"></a><br><a href="cases/zgh024-step-5-pixel-snowball-fight.md">Step 5: Playable Pixel-Art Snowball Fight</a> · 👍 14</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alex-prompter-step-5-collapse-run"><img src="assets/thumbs/alex-prompter-step-5-collapse-run.jpg" width="200" alt="Step 5: Collapse Run Endless Runner"></a><br><a href="cases/alex-prompter-step-5-collapse-run.md">Step 5: Collapse Run Endless Runner</a> · 👍 20</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zgh024-step-5-pixel-snowball-fight"><img src="assets/thumbs/zgh024-step-5-pixel-snowball-fight.jpg" width="200" alt="Step 5: Playable Pixel-Art Snowball Fight"></a><br><a href="cases/zgh024-step-5-pixel-snowball-fight.md">Step 5: Playable Pixel-Art Snowball Fight</a> · 👍 14</td>
 </tr>
 </table>
 
@@ -70,10 +70,10 @@ Step 5 side by side with other models. Each comparison also appears in the other
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/solenxp-gpt-6-2-astra-vs-step-5-gta-browser"><img src="assets/thumbs/solenxp-gpt-6-2-astra-vs-step-5-gta-browser.jpg" width="200" alt="GPT-6.2 Astra vs Step 5: GTA-Style Browser Games"></a><br><a href="comparisons/solenxp-gpt-6-2-astra-vs-step-5-gta-browser.md">GPT-6.2 Astra vs Step 5: GTA-Style Browser Games</a> · 👍 68</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moroccan-oasis"><img src="assets/thumbs/moroccan-oasis.jpg" width="200" alt="Moroccan Oasis"></a><br><a href="comparisons/moroccan-oasis.md">Moroccan Oasis</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sakura-viaduct"><img src="assets/thumbs/sakura-viaduct.jpg" width="200" alt="Sakura Viaduct"></a><br><a href="comparisons/sakura-viaduct.md">Sakura Viaduct</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lavender-mill"><img src="assets/thumbs/lavender-mill.jpg" width="200" alt="Lavender Mill"></a><br><a href="comparisons/lavender-mill.md">Lavender Mill</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-rain-noodle"><img src="assets/thumbs/neon-rain-noodle.jpg" width="200" alt="Neon Rain Noodle"></a><br><a href="comparisons/neon-rain-noodle.md">Neon Rain Noodle</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/moroccan-oasis"><img src="assets/thumbs/moroccan-oasis.jpg" width="200" alt="Moroccan Oasis"></a><br><a href="comparisons/moroccan-oasis.md">Moroccan Oasis</a> · 👍 59</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dyfwsammy-glm-5-4-vs-step-5-jet-engine"><img src="assets/thumbs/dyfwsammy-glm-5-4-vs-step-5-jet-engine.jpg" width="200" alt="GLM 5.4 vs Step 5: Jet Engine Blueprint"></a><br><a href="comparisons/dyfwsammy-glm-5-4-vs-step-5-jet-engine.md">GLM 5.4 vs Step 5: Jet Engine Blueprint</a> · 👍 46</td>
